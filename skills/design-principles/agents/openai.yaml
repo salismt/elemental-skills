@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Principles"
+  short_description: "Turn recurring tradeoffs into project decision rules"
+  default_prompt: "Use $design-principles to find recurring tradeoffs in this project and show which decisions each proposed rule would change."

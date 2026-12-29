@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Goals"
+  short_description: "Define and check project and subsystem outcomes"
+  default_prompt: "Use $project-goals to connect subsystem measures to our overall outcome and check what we can measure today."

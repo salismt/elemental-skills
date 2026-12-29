@@ -1,0 +1,19 @@
+{
+  "name": "elemental-skills",
+  "version": "0.1.0",
+  "description": "Turn recurring tradeoffs into project principles, define success for each subsystem and test proposals against evidence before delegating decisions.",
+  "author": {
+    "name": "salismt",
+    "url": "https://github.com/salismt"
+  },
+  "homepage": "https://github.com/salismt/elemental-skills",
+  "repository": "https://github.com/salismt/elemental-skills",
+  "license": "MIT",
+  "keywords": [
+    "decision-making",
+    "principles",
+    "project-goals",
+    "research",
+    "evals"
+  ]
+}

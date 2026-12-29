@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empirical Research"
+  short_description: "Test an idea against project goals and principles"
+  default_prompt: "Use $empirical-research to check this proposal against our principles and goals, run the most informative feasible check, and recommend a decision."
